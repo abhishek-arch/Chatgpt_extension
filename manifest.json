@@ -1,0 +1,20 @@
+{
+    "name":"chatgpt-enhancer",
+    "version":"1.0.0",
+    "description":"Enhances ChatGPT with additional features and functionalities.",
+    "manifest_version":3,
+    "permissions":["storage","activeTab","scripting"],
+    "background":{
+        "service_worker":"background.js"
+    },
+    "content_scripts":[
+        {
+            "matches":["https://chatgpt.com/*"],
+            "js":["content.js"]         
+}
+    ],
+    "action":{
+        "default_popup":"popup.html"
+    }
+        
+}
